@@ -1,0 +1,45 @@
+/* M CLASS - right-to-left adjustments for Kurdish Sorani and Arabic (active when <html dir="rtl">) */
+html[dir="rtl"] body,
+html[dir="rtl"] :is(h1, h2, h3, input, select, textarea, button, .btn, .stmt) {
+  font-family: "Noto Sans Arabic", Tahoma, "Segoe UI", system-ui, sans-serif;
+}
+html[dir="rtl"] *:not(.logo) {
+  letter-spacing: normal !important;
+}
+html[dir="rtl"] :is(h1, h2, h3) {
+  line-height: 1.35;
+}
+html[dir="rtl"] .stmt {
+  line-height: 1.5;
+  font-weight: 600;
+}
+html[dir="rtl"] .logo {
+  margin-right: 0;
+  margin-left: auto;
+}
+html[dir="rtl"] .perks div {
+  border-left: 0;
+  padding-left: 0;
+  border-right: 1px solid var(--c3);
+  padding-right: 1rem;
+}
+html[dir="rtl"] .badge {
+  left: auto;
+  right: 0.6rem;
+}
+html[dir="rtl"] .err {
+  border-left: 0;
+  padding-left: 0;
+  border-right: 2px solid var(--c5);
+  padding-right: 0.7rem;
+}
+html[dir="rtl"] input[type="email"],
+html[dir="rtl"] input[type="tel"],
+html[dir="rtl"] input[type="password"] {
+  direction: ltr;
+  text-align: right;
+}
+html[dir="rtl"] .qty,
+html[dir="rtl"] .cnt {
+  direction: ltr;
+}
